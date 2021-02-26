@@ -2,6 +2,17 @@
 
 ## Team Members
 
+[Nikita Adekar](https://github.com/orgs/CMPUT301W21T24/people/nikitaadekar)
+
+[Kevin Zhu](https://github.com/orgs/CMPUT301W21T24/people/kjzhu20)
+
+[Tyler Bach](https://github.com/orgs/CMPUT301W21T24/people/tpbach)
+
+[Ryan Brooks](https://github.com/orgs/CMPUT301W21T24/people/rbrooks1)
+
+[Linray Wu](https://github.com/orgs/CMPUT301W21T24/people/Linrui06)
+
+[Matthew Fournier](https://github.com/orgs/CMPUT301W21T24/people/MatthewFournier)
 
 ## Part 2 Deliverables
 [Product Backlog](https://github.com/CMPUT301W21T24/PenguinDive/projects/1)
