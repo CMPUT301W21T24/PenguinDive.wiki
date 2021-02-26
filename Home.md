@@ -21,6 +21,8 @@
 
 [User Interface Mockup](https://github.com/CMPUT301W21T24/PenguinDive/wiki/User-Interface-Mockup)
 
+[UML Diagram](https://github.com/CMPUT301W21T24/PenguinDive/wiki/UML-Diagram)
+
 ## Part 3 Deliverables
 
 
