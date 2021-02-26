@@ -12,7 +12,7 @@
 ## Part 2 Deliverables
 [Product Backlog](https://github.com/CMPUT301W21T24/PenguinDive/projects/1)
 
-[Storyboard Sequences](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Storyboard-Mockup)
+[Storyboard Sequences](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Storyboard-Sequences)
 
 [User Interface Mockup](https://github.com/CMPUT301W21T24/PenguinDive/wiki/User-Interface-Mockup)
 
