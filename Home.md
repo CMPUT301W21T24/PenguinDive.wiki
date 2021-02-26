@@ -8,4 +8,4 @@
 
 [Storyboard Sequences](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Storyboard-Mockup)
 
-[User Interface Mockup](https://github.com/CMPUT301W21T24/PenguinDive/blob/main/doc/User%20Interface%20Mockups.pdf)
+[User Interface Mockup](https://github.com/CMPUT301W21T24/PenguinDive/wiki/User-Interface-Mockup)
