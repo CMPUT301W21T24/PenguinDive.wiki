@@ -18,6 +18,8 @@
 
 [UML Diagram](https://github.com/CMPUT301W21T24/PenguinDive/wiki/UML-Diagram)
 
+[Feedback](https://github.com/CMPUT301W21T24/PenguinDive/blob/main/doc/T24_p2_feedback.txt)
+
 ## Part 3 Deliverables
 [Product Backlog](https://github.com/CMPUT301W21T24/PenguinDive/projects/1)
 
