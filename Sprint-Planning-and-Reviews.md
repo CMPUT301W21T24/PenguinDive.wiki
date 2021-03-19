@@ -1,6 +1,15 @@
-## [2021_02_23](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_02_23.txt)
-## [2021_03_06](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_06.txt)
-## [2021_03_09](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_09.txt)
-## [2021_03_11](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_11.txt)
-## [2021_03_15](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_15.txt)
-## [2021_03_18](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_02_18.txt)
+# Meeting Schedule
+### Regular Times:
+* Every Monday @ 7:00pm MST  
+* Every Thursday @ 7:30pm MST (After TA meeting)
+### Extra Days (only if required for workload):
+* Tuesdays @ 1:00pm MST
+* Saturdays @ 4:00pm MST
+
+# Previous Meetings
+### [February 23rd, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_02_23.txt)
+### [March 6th, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_06.txt)
+### [March 9th, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_09.txt)
+### [March 11th, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_11.txt)
+### [March 15th, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_03_15.txt)
+### [Marth 18th, 2021](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/Minutes/2021_02_18.txt)
