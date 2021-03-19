@@ -27,7 +27,7 @@
 
 [UML Diagram](https://github.com/CMPUT301W21T24/PenguinDive/wiki/UML-Diagram)
 
-[Sprint Planning and Reviews]()
+[Sprint Planning and Reviews](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Sprint-Planning-and-Reviews)
 
 [Java Docs]()
 
