@@ -29,6 +29,6 @@
 
 [Sprint Planning and Reviews](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Sprint-Planning-and-Reviews)
 
-[Java Docs **TODO]()
+[Java Docs](https://github.com/CMPUT301W21T24/PenguinDive/tree/main/doc/javadocs)
 
 ## Part 4 Deliverables
