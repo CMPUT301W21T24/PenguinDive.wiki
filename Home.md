@@ -36,4 +36,6 @@
 
 [Java Docs](https://github.com/CMPUT301W21T24/PenguinDive/tree/main/doc/javadocs)
 
+[Feedback](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/doc/T24_p3_feedback.txt)
+
 ## Part 4 Deliverables
