@@ -51,4 +51,4 @@
 
 [Java Docs](https://github.com/CMPUT301W21T24/PenguinDive/tree/main/doc/javadocs)
 
-[Demo Video]()
+[Demo Video](https://www.youtube.com/watch?v=eCN99NVcbx4)
