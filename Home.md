@@ -52,4 +52,5 @@
 [Java Docs](https://github.com/CMPUT301W21T24/PenguinDive/tree/main/doc/javadocs)
 
 [Demo Video (Youtube)](https://www.youtube.com/watch?v=eCN99NVcbx4)
+
 [Demo Video (Download)](https://github.com/CMPUT301W21T24/PenguinDive/blob/main/doc/Team%20Penguin%20Demo%20Video%20Project%20Part%204_360p.mp4?raw=true)
