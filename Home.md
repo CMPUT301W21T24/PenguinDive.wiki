@@ -39,3 +39,14 @@
 [Feedback](https://raw.githubusercontent.com/CMPUT301W21T24/PenguinDive/main/doc/T24_p3_feedback.txt)
 
 ## Part 4 Deliverables
+[Product Backlog](https://github.com/CMPUT301W21T24/PenguinDive/projects/1)
+
+[Storyboard Sequences](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Storyboard-Sequences)
+
+[User Interface Mockup](https://github.com/CMPUT301W21T24/PenguinDive/wiki/User-Interface-Mockup)
+
+[UML Diagram](https://github.com/CMPUT301W21T24/PenguinDive/wiki/UML-Diagram)
+
+[Sprint Planning and Reviews](https://github.com/CMPUT301W21T24/PenguinDive/wiki/Sprint-Planning-and-Reviews)
+
+[Java Docs](https://github.com/CMPUT301W21T24/PenguinDive/tree/main/doc/javadocs)
